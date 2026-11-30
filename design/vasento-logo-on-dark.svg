@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="738.67" height="627.53" viewBox="271.58 133.07 738.67 627.53">
+<g
+   id="g883"><g
+     transform="matrix(2.316075011752936 0 0 2.316075011752936 640.9240750000001 396.6155)"
+     id="logo-logo">
+<g
+   style=""
+   paint-order="stroke"
+   id="g22">
+		<g
+   transform="matrix(0.917930923744532 0 0 0.9179309237445321 0 0)"
+   id="g20">
+<g
+   style=""
+   paint-order="stroke"
+   id="g18">
+		<g
+   transform="matrix(1 0 0 1 0 0)"
+   id="g16">
+<linearGradient
+   id="SVGID_2_179106"
+   gradientUnits="userSpaceOnUse"
+   gradientTransform="matrix(1 0 0 1 -100 -100)"
+   x1="0"
+   y1="0"
+   x2="0"
+   y2="200">
+<stop
+   offset="0%"
+   style="stop-color:#E9AB49;stop-opacity: 1"
+   id="stop9" />
+<stop
+   offset="100%"
+   style="stop-color:#F6E9C9;stop-opacity: 1"
+   id="stop11" />
+</linearGradient>
+<polygon
+   style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: url(#SVGID_2_179106); fill-rule: nonzero; opacity: 1;"
+   paint-order="stroke"
+   points="100,100 0,100 0,95.12 95.12,95.12 95.12,-95.12 -95.12,-95.12 -95.12,0 -100,0 -100,-100 100,-100 100,100 "
+   id="polygon14" />
+</g>
+</g>
+</g>
+</g>
+</g><g
+     transform="matrix(1.9211538461538462 0 0 1.9211538461538462 640.924075 395.1170000000001)"
+     id="tagline-3a78d944-c0db-44d4-8ad5-60158c925687-logo">
+<g
+   style=""
+   paint-order="stroke"
+   id="g39">
+		<g
+   transform="matrix(1 0 0 1 0 0)"
+   id="tagline-3a78d944-c0db-44d4-8ad5-60158c925687-logo-path-0">
+<linearGradient
+   id="SVGID_179107"
+   gradientUnits="userSpaceOnUse"
+   gradientTransform="matrix(1 0 0 1 3.6799999999999997 -64.4)"
+   x1="-3.680000000000007"
+   y1="-16.480880000000013"
+   x2="-3.680000000000007"
+   y2="87.51911999999999">
+<stop
+   offset="0%"
+   style="stop-color:#E9AB49;stop-opacity: 1"
+   id="stop31" />
+<stop
+   offset="100%"
+   style="stop-color:#F6E9C9;stop-opacity: 1"
+   id="stop33" />
+</linearGradient>
+<path
+   style="stroke: rgb(255,255,255); stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: url(#SVGID_179107); fill-rule: nonzero; opacity: 1;"
+   paint-order="stroke"
+   transform=" translate(-22.035, 32.2)"
+   d="M 3.68 -64.4 L 17.2 0 L 26.86 0 L 40.39 -64.4 L 33.95 -64.4 L 22.08 -7.64 L 10.12 -64.4 Z"
+   stroke-linecap="round"
+   id="path36" />
+</g>
+</g>
+</g></g>
+<g
+   transform="matrix(1.9211538461538462 0 0 1.9211538461538462 640.9159703960419 673.0046298774039)"
+   id="text-logo">
+<g
+   style=""
+   paint-order="stroke"
+   id="g28">
+		<g
+   transform="matrix(1 0 0 1 0 0)"
+   id="text-logo-path-0">
+<path
+   style="stroke: rgb(255,255,255); stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: #F8F8FA; fill-rule: nonzero; opacity: 1;"
+   paint-order="stroke"
+   transform=" translate(-167.85, 18.55)"
+   d="M 2.12 -37.1 L 9.91 0 L 15.48 0 L 23.27 -37.1 L 19.56 -37.1 L 12.72 -4.4 L 5.83 -37.1 Z M 53.24 0 L 56.95 0 L 59.07 -10.07 L 68.56 -10.07 L 70.68 0 L 74.39 0 L 66.59 -37.1 L 61.03 -37.1 Z M 59.76 -13.25 L 63.84 -32.7 L 67.92 -13.25 Z M 116.55 0.53 C 121.53 0.53 125.56 -0.85 125.56 -7.95 L 125.56 -9.01 C 125.56 -17.54 111.25 -23 111.25 -28.09 C 111.25 -32.91 113.31 -33.92 116.55 -33.92 C 119.78 -33.92 121.85 -32.91 121.85 -28.09 L 121.85 -25.97 L 125.56 -25.97 L 125.56 -29.15 C 125.56 -36.25 121.58 -37.63 116.55 -37.63 C 111.56 -37.63 107.54 -36.25 107.54 -29.15 L 107.54 -28.09 C 107.54 -20.46 121.85 -15 121.85 -9.01 C 121.85 -4.19 119.78 -3.18 116.55 -3.18 C 113.31 -3.18 111.25 -4.19 111.25 -9.01 L 111.25 -11.77 L 107.54 -11.77 L 107.54 -7.95 C 107.54 -0.95 111.51 0.53 116.55 0.53 Z M 161.89 -37.1 L 161.89 0 L 177.79 0 L 177.79 -3.18 L 165.6 -3.18 L 165.6 -16.96 L 174.61 -16.96 L 174.61 -20.14 L 165.6 -20.14 L 165.6 -33.92 L 177.26 -33.92 L 177.26 -37.1 Z M 212.53 -37.1 L 212.53 0 L 216.24 0 L 216.24 -28.09 L 227.79 0 L 231.5 0 L 231.5 -37.1 L 227.79 -37.1 L 227.79 -9.01 L 216.24 -37.1 Z M 282.68 -37.1 L 265.19 -37.1 L 265.19 -33.92 L 272.08 -33.92 L 272.08 0 L 275.79 0 L 275.79 -33.92 L 282.68 -33.92 Z M 315.56 -29.15 L 315.56 -7.95 C 315.56 -0.85 319.59 0.53 324.57 0.53 C 329.61 0.53 333.58 -0.95 333.58 -7.95 L 333.58 -29.15 C 333.58 -36.25 329.61 -37.63 324.57 -37.63 C 319.59 -37.63 315.56 -36.25 315.56 -29.15 Z M 319.27 -9.01 L 319.27 -28.09 C 319.27 -32.91 321.34 -33.92 324.57 -33.92 C 327.81 -33.92 329.87 -32.91 329.87 -28.09 L 329.87 -9.01 C 329.87 -4.19 327.81 -3.18 324.57 -3.18 C 321.34 -3.18 319.27 -4.19 319.27 -9.01 Z"
+   stroke-linecap="round"
+   id="path25" />
+</g>
+</g>
+</g>
+
+</svg>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="493.23" height="493.23" viewBox="394.31 150.00 493.23 493.23">
+<g
+   id="g883"><g
+     transform="matrix(2.316075011752936 0 0 2.316075011752936 640.9240750000001 396.6155)"
+     id="logo-logo">
+<g
+   style=""
+   paint-order="stroke"
+   id="g22">
+		<g
+   transform="matrix(0.917930923744532 0 0 0.9179309237445321 0 0)"
+   id="g20">
+<g
+   style=""
+   paint-order="stroke"
+   id="g18">
+		<g
+   transform="matrix(1 0 0 1 0 0)"
+   id="g16">
+<linearGradient
+   id="SVGID_2_179106"
+   gradientUnits="userSpaceOnUse"
+   gradientTransform="matrix(1 0 0 1 -100 -100)"
+   x1="0"
+   y1="0"
+   x2="0"
+   y2="200">
+<stop
+   offset="0%"
+   style="stop-color:#BA4E15;stop-opacity: 1"
+   id="stop9" />
+<stop
+   offset="100%"
+   style="stop-color:#F4DACD;stop-opacity: 1"
+   id="stop11" />
+</linearGradient>
+<polygon
+   style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: url(#SVGID_2_179106); fill-rule: nonzero; opacity: 1;"
+   paint-order="stroke"
+   points="100,100 0,100 0,95.12 95.12,95.12 95.12,-95.12 -95.12,-95.12 -95.12,0 -100,0 -100,-100 100,-100 100,100 "
+   id="polygon14" />
+</g>
+</g>
+</g>
+</g>
+</g><g
+     transform="matrix(1.9211538461538462 0 0 1.9211538461538462 640.924075 395.1170000000001)"
+     id="tagline-3a78d944-c0db-44d4-8ad5-60158c925687-logo">
+<g
+   style=""
+   paint-order="stroke"
+   id="g39">
+		<g
+   transform="matrix(1 0 0 1 0 0)"
+   id="tagline-3a78d944-c0db-44d4-8ad5-60158c925687-logo-path-0">
+<linearGradient
+   id="SVGID_179107"
+   gradientUnits="userSpaceOnUse"
+   gradientTransform="matrix(1 0 0 1 3.6799999999999997 -64.4)"
+   x1="-3.680000000000007"
+   y1="-16.480880000000013"
+   x2="-3.680000000000007"
+   y2="87.51911999999999">
+<stop
+   offset="0%"
+   style="stop-color:#BA4E15;stop-opacity: 1"
+   id="stop31" />
+<stop
+   offset="100%"
+   style="stop-color:#F4DACD;stop-opacity: 1"
+   id="stop33" />
+</linearGradient>
+<path
+   style="stroke: rgb(255,255,255); stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: url(#SVGID_179107); fill-rule: nonzero; opacity: 1;"
+   paint-order="stroke"
+   transform=" translate(-22.035, 32.2)"
+   d="M 3.68 -64.4 L 17.2 0 L 26.86 0 L 40.39 -64.4 L 33.95 -64.4 L 22.08 -7.64 L 10.12 -64.4 Z"
+   stroke-linecap="round"
+   id="path36" />
+</g>
+</g>
+</g></g>
+
+</svg>

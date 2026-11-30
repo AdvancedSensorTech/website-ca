@@ -1,0 +1,81 @@
+/* Web versions of the two company fonts (SIL Open Font License). Generated list; see README.md. */
+
+@font-face {
+  font-family: "Antonio";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("antonio/Antonio-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Antonio";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("antonio/Antonio-Medium.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Antonio";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("antonio/Antonio-SemiBold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Antonio";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("antonio/Antonio-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("instrument-sans/InstrumentSans-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("instrument-sans/InstrumentSans-Medium.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("instrument-sans/InstrumentSans-SemiBold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("instrument-sans/InstrumentSans-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("instrument-sans/InstrumentSans-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url("instrument-sans/InstrumentSans-SemiBoldItalic.woff2") format("woff2");
+}

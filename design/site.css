@@ -1,0 +1,46 @@
+/* Holding page for the two websites: one dark page, content only in the HTML.
+   Every colour, font, size and space comes from tokens.css (linked before this file). */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--color-surface-dark); }
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--color-surface-dark);
+  color: var(--color-page);
+  font-family: var(--font-text);
+  font-weight: var(--weight-text);
+  font-size: var(--size-body);
+  line-height: var(--line-text);
+}
+.page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-4) var(--space-12);
+  display: flex;
+  flex-direction: column;
+}
+@media (min-width: 700px) { .page { padding: var(--space-12) var(--space-8) var(--space-16); } }
+.page > main { margin-top: auto; margin-bottom: auto; padding: var(--space-12) 0; }
+/* The logo file has empty space on its left (6.9% of its width); the negative margin lines the mark up with the text edge. */
+.page > header { max-width: 280px; margin: 0 0 var(--space-16); }
+.logo { display: block; width: 100%; height: auto; margin: 0 0 0 -6.9%; }
+h1 {
+  margin: 0 0 var(--space-6);
+  font-family: var(--font-title);
+  font-weight: var(--weight-title);
+  font-size: var(--size-h1);
+  line-height: var(--line-title);
+  color: var(--color-accent-on-dark);
+  overflow-wrap: break-word;
+}
+h1::after { content: ""; display: block; width: var(--space-16); height: 2px; background: var(--color-page); margin-top: var(--space-6); }
+@media (min-width: 700px) { h1 { font-size: var(--size-display); } }
+p { margin: 0 0 var(--space-2); max-width: var(--measure); color: var(--color-page); }
+.lead { font-size: var(--size-lead); }
+.contact { margin-top: var(--space-12); }
+a { color: var(--color-page); text-decoration: underline; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--color-accent-on-dark); outline-offset: 3px; }

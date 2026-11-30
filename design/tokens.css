@@ -1,0 +1,138 @@
+/* Vasento design tokens: the single source for colours, fonts and spacing.
+   Decks, one-pagers and both websites take their values from this file.
+   Edit here only, then run sync-websites.sh.
+
+   Colours: the set was chosen by Federico on 2026-11-30 from four options. The colours were taken
+   from a photograph of a night street scene; only the colours are used, never the photograph.
+   Token names describe roles, not colours, so the palette can change without renaming. */
+
+:root {
+  /* Text and surfaces */
+  --color-text:         #2B1D44;  /* indigo: titles and text on light pages; the name in the logo */
+  --color-ink:          #14131C;  /* long body text */
+  --color-page:         #F8F8FA;  /* near-white: page background; text on dark surfaces */
+  --color-white:        #FFFFFF;  /* cards, print */
+  --color-panel:        #E8E6ED;  /* pale indigo tint: panels */
+  --color-stripe:       #F1F0F4;  /* paler indigo tint: table stripes, quiet blocks */
+  --color-line:         #CAC5D3;  /* borders, rules */
+  --color-surface-dark: #1D142E;  /* dark indigo: the main dark surface for covers, page tops and dark pages */
+
+  /* Accent */
+  --color-accent:      #BA4E15;  /* rust orange: logo, key figures, rules and other decoration; large titles on dark surfaces */
+  --color-accent-dark: #AC4813;  /* rust orange, deeper: links and small coloured text on light backgrounds */
+  --color-accent-on-dark: #E9AB49;  /* the accent on dark surfaces: titles, key figures, the logo mark; contrast 8.7:1 on --color-surface-dark */
+  --color-touch:       #CA8B1B;  /* ochre yellow: small touches only, such as fills in diagrams; never a panel, never text */
+
+  /* Logo only */
+  --color-fade-end: #F4DACD;  /* end of the fade in the logo mark (pale orange); not used elsewhere */
+
+  /* Rules of use
+     - Light pages: page background; titles and text in --color-text (--color-ink for long text);
+       the accent as decoration only (a rule, the frame around a key figure, the logo). The accent is
+       not used for text on light backgrounds. Links and small coloured text use --color-accent-dark.
+     - Dark surfaces (--color-surface-dark): titles and key figures use --color-accent-on-dark
+       (contrast 8.7:1); all other text in --color-page; links and thin rules in --color-page, underlined.
+     - The ochre yellow (--color-touch) is never a panel.
+     - The logo mark fades from the accent to --color-fade-end. A solid mark exists for very small sizes, the favicon and one-colour uses.
+     - Chart colours are a separate series, defined below. */
+
+  /* Type
+     - Antonio is for titles of about eight words or fewer and for key figures; longer headings
+       and all subtitles use Instrument Sans SemiBold.
+     - Sentence case everywhere; no all-capital labels (the name in the logo is the only
+       capitalised element). */
+  --font-title: "Antonio", "Arial Narrow", sans-serif;   /* short titles and large figures only */
+  --font-text:  "Instrument Sans", Arial, sans-serif;     /* subtitles, body text, tables, everything else */
+  --weight-title: 500;
+  --weight-title-strong: 600;
+  --weight-text: 400;
+  --weight-text-strong: 600;
+
+  /* Type scale (rem; px value at a 16px root in brackets) */
+  --size-caption: 0.8125rem;  /* 13 */
+  --size-small:   0.9375rem;  /* 15 */
+  --size-body:    1.0625rem;  /* 17 */
+  --size-lead:    1.25rem;    /* 20 */
+  --size-h3:      1.5rem;     /* 24 */
+  --size-h2:      2.25rem;    /* 36 */
+  --size-h1:      3.5rem;     /* 56 */
+  --size-display: 6rem;       /* 96 */
+  --line-text:  1.5;
+  --line-title: 1.1;
+  --measure: 68ch;  /* longest line of body text */
+
+  /* Spacing (base 4px) */
+  --space-1:  0.25rem;  /* 4 */
+  --space-2:  0.5rem;   /* 8 */
+  --space-3:  0.75rem;  /* 12 */
+  --space-4:  1rem;     /* 16 */
+  --space-6:  1.5rem;   /* 24 */
+  --space-8:  2rem;     /* 32 */
+  --space-12: 3rem;     /* 48 */
+  --space-16: 4rem;     /* 64 */
+  --space-24: 6rem;     /* 96 */
+
+  /* Shape */
+  --radius: 0;  /* square corners everywhere, like the frame of the logo */
+  --border: 1px solid var(--color-line);
+  --rule-accent: 4px;  /* thickness of the short accent rule under a title */
+  --status-square: 0.75rem;  /* side of one status square on pages (slides use --slide-meter) */
+  --status-gap: 0.1875rem;
+  --status-border: 2px;
+
+  /* Chart series: a separate set, not brand colours.
+     A chart highlights one series in rust orange and keeps the others in indigo, ochre yellow and slate.
+     Never more than four series. Always label series directly or with a legend, never by colour alone. */
+  --chart-1: #BA4E15;  /* rust orange: the series to notice */
+  --chart-2: #2B1D44;  /* indigo */
+  --chart-3: #B47C18;  /* ochre yellow */
+  --chart-4: #8675A3;  /* slate */
+  --chart-grid: var(--color-line);
+
+  /* Slides: sizes on the 16:9 slide canvas, designed at 1280 × 720 px (canvas px in brackets).
+     --slide-unit is one canvas pixel. It is a container query unit, so it scales with the slide and
+     only works inside a deck container (templates/deck.css); elsewhere these tokens are not used. */
+  --slide-unit: calc(100cqw / 1280);
+  --slide-margin:   calc(80 * var(--slide-unit));   /* left and right margins */
+  --slide-top:      calc(72 * var(--slide-unit));   /* space above the title */
+  --slide-display:  calc(168 * var(--slide-unit));  /* cover and section titles (Antonio) */
+  --slide-figure:   calc(200 * var(--slide-unit));  /* key figure in the open frame (Antonio) */
+  --slide-title-large: calc(112 * var(--slide-unit)); /* closing title (Antonio) */
+  --slide-title:    calc(48 * var(--slide-unit));   /* slide titles (Antonio); a 56-character title fits on one line */
+  --slide-statement: calc(64 * var(--slide-unit));  /* statement slide text (Antonio) */
+  --slide-subtitle: calc(36 * var(--slide-unit));   /* cover subtitle */
+  --slide-lead:     calc(28 * var(--slide-unit));   /* lead text; the slide version of --size-lead */
+  --slide-heading:  calc(25 * var(--slide-unit));   /* item and column headings (Instrument Sans SemiBold) */
+  --slide-body:     calc(22 * var(--slide-unit));   /* item text, list items, timeline lines */
+  --slide-label:    calc(20 * var(--slide-unit));   /* status labels, notes, cover details; the smallest text on a slide except the footer */
+  --slide-footer:   calc(14 * var(--slide-unit));   /* footer text */
+  --slide-logo-width:  calc(172 * var(--slide-unit));  /* logo in the slide footer */
+  --slide-logo-height: calc(61 * var(--slide-unit));
+  --slide-space-1:  calc(4 * var(--slide-unit));
+  --slide-space-2:  calc(8 * var(--slide-unit));
+  --slide-space-3:  calc(12 * var(--slide-unit));
+  --slide-space-4:  calc(16 * var(--slide-unit));
+  --slide-space-6:  calc(24 * var(--slide-unit));
+  --slide-space-8:  calc(32 * var(--slide-unit));
+  --slide-space-12: calc(48 * var(--slide-unit));
+  --slide-space-16: calc(64 * var(--slide-unit));
+  --slide-rule:     calc(3 * var(--slide-unit));    /* the short rule above each item heading */
+  --slide-meter:    calc(14 * var(--slide-unit));   /* side of one square of the status meter */
+  --slide-frame:    calc(10 * var(--slide-unit));   /* open frame around a key figure */
+  --slide-frame-cover: calc(14 * var(--slide-unit)); /* open frame on the cover */
+
+  /* Rules for building blocks
+     - Tables: header row in text SemiBold with an indigo bottom border; rows separated by line-colour
+       rules; no vertical borders; optional stripes in --color-stripe; figures right-aligned with tabular numbers.
+     - Panels: --color-panel or --color-stripe fill, no border, no shadow, square corners.
+     - Status: one look everywhere (pages, documents, slides): three small squares followed by the label in
+       words. Filled squares give the level: three = in use, two = reached, one = ahead. Filled squares take
+       the accent, empty ones an outline in the text colour, so the level never depends on colour alone.
+       Squares are used for status only, never as bullets.
+     - Photos: real photographs of the hardware and the tests, natural colour, no stock images,
+       square corners, caption below in caption size.
+     - Diagrams: line drawings, indigo lines 1.5px on near-white, ochre yellow for filled areas, rust orange for
+       the one thing to notice.
+     - The open square frame of the logo may be used once per page or slide as a device around a
+       key figure; nowhere else. */
+}
